@@ -1,0 +1,23 @@
+<!-- 总览页骨架：版式按 Robert 2026-12-03 最新口径
+     英雄行标题 16px 半粗(32rpx) / 金额只写带符号金额不写日期 / 基金清单 11px(22rpx)
+     日期写具体日期；份额披露日单独标注，不冒充盘中日期；行式排布不用块状卡片 -->
+<view class="page">
+  <view class="hero">
+    <view class="hero-title">{{heroTitle}}</view>
+    <view class="hero-amount {{heroAmount >= 0 ? 'pos' : 'neg'}}">{{heroAmountText}}</view>
+    <view class="hero-funds">{{fundListText}}</view>
+    <view class="hero-date">份额披露日 {{tradeDate}}（T+1 披露）</view>
+  </view>
+
+  <view class="section-title">6 只核心宽基 · 单日净申赎</view>
+  <view class="row" wx:for="{{funds}}" wx:key="code">
+    <view class="row-main">
+      <text class="fund-name">{{item.name}}</text>
+      <text class="fund-code">{{item.code}}</text>
+    </view>
+    <text class="fund-net {{item.net_yi >= 0 ? 'pos' : 'neg'}}">{{item.netText}}</text>
+  </view>
+
+  <view class="disclaimer">{{disclaimer}}</view>
+  <view class="updated">数据生成时间 {{generatedAt}}</view>
+</view>

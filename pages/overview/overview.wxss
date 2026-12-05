@@ -1,0 +1,17 @@
+/* 白灰底、文字彩色（Robert 2026-12-01 定）；手机优先；点按目标 ≥88rpx(44px) */
+.page { background: #f7f7f5; min-height: 100vh; padding: 32rpx 28rpx 48rpx; box-sizing: border-box; }
+.hero { padding: 8rpx 0 28rpx; border-bottom: 1rpx solid #e3e3de; }
+.hero-title { font-size: 32rpx; font-weight: 600; color: #1a1a18; line-height: 1.35; }
+.hero-amount { font-size: 72rpx; font-weight: 700; line-height: 1.15; margin-top: 10rpx; font-variant-numeric: tabular-nums; }
+.hero-funds { font-size: 22rpx; color: #6b6b66; line-height: 1.5; margin-top: 10rpx; }
+.hero-date { font-size: 24rpx; color: #8a8a84; margin-top: 8rpx; }
+.pos { color: #c0392b; }   /* 净申购红（A股习惯：红涨绿跌，申购为正） */
+.neg { color: #1e8449; }
+.section-title { font-size: 28rpx; font-weight: 600; color: #1a1a18; margin: 32rpx 0 8rpx; }
+.row { display: flex; justify-content: space-between; align-items: center; min-height: 88rpx; border-bottom: 1rpx solid #ecece7; }
+.row-main { display: flex; flex-direction: column; }
+.fund-name { font-size: 28rpx; color: #1a1a18; }
+.fund-code { font-size: 22rpx; color: #8a8a84; font-variant-numeric: tabular-nums; }
+.fund-net { font-size: 30rpx; font-weight: 600; font-variant-numeric: tabular-nums; }
+.disclaimer { font-size: 22rpx; color: #8a8a84; line-height: 1.6; margin-top: 36rpx; }
+.updated { font-size: 22rpx; color: #a8a8a2; margin-top: 10rpx; }
