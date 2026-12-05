@@ -1,0 +1,11 @@
+{
+  "pages": ["pages/overview/overview"],
+  "window": {
+    "navigationBarTitleText": "小汪队持仓跟踪",
+    "navigationBarBackgroundColor": "#12101F",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#12101F"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

@@ -1,0 +1,10 @@
+{
+  "description": "小汪队持仓跟踪：交易所公开数据查询工具",
+  "appid": "your-appid",
+  "projectname": "xiaowangdui",
+  "compileType": "miniprogram",
+  "libVersion": "3.4.0",
+  "cloudfunctionRoot": "cloudfunctions/",
+  "setting": { "es6": true, "minified": true, "postcss": true },
+  "condition": {}
+}
